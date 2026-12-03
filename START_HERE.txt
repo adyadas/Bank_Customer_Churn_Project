@@ -1,0 +1,16 @@
+BANK CUSTOMER CHURN PROJECT — START HERE
+
+1. Extract this ZIP.
+2. Open the extracted folder in VS Code.
+3. Open Terminal in this folder.
+4. Run:
+   python -m venv .venv
+   .venv\Scripts\activate
+   pip install -r requirements.txt
+5. Train:
+   python train_model.py
+6. Start dashboard:
+   streamlit run app.py
+
+Read README.md for full instructions.
+Read report/Research_Paper.md and report/Executive_Summary.md for documentation.
